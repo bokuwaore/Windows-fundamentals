@@ -40,4 +40,19 @@ viewing permissionns on a folder:
 
   System32 holds inmportant files that are critical for OS (deleting or altering files here can make windows break)
 
-  
+  Admin can make changes to system like add/delete users, modify groups and settings
+
+  Standard can only mkae changes in files that the user made
+
+  the commande lusrmgr.msc lets you see local user and group management descriptions
+
+  User Account control promts a user with elevated permissions to confirm they are able to run those commands
+
+in the control panel if you click programs then features it tells you who installed app, publisher and version of app
+
+control panel give you more complex settings and actions
+
+Task Manager provides info about application and what is currently running on system. Also shows CPU and RAM usage (ctrl + shift + esc gives shortcute to task manager)
+
+Room Completion:
+<img width="844" height="245" alt="image" src="https://github.com/user-attachments/assets/8638d2b4-fcb6-4afe-9016-f84c36d36738" />
