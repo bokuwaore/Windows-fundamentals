@@ -56,3 +56,15 @@ Task Manager provides info about application and what is currently running on sy
 
 Room Completion:
 <img width="844" height="245" alt="image" src="https://github.com/user-attachments/assets/8638d2b4-fcb6-4afe-9016-f84c36d36738" />
+
+<h1>Windows Fundamentals 2</h1>
+
+**System Configuration**
+used for advanced t/s and used for startup issues (need admin)
+- General tab lets selection of devices and services for windows to load upon boot (Normal, Diag, Selective)
+- Service lists all services configured for the system regardless of running or stopped
+- startup lets you open task manager to manage startup items (press win + r or shell:startup)
+  
+View advanced system setting opens system properties
+it lets you use extra virtual memory when physical RAM becomes full and making computer crash
+You can create a crash dump to prevent Blue Screen of death and helps analysts understand what went wrong during the crash
