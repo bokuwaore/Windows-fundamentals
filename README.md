@@ -68,3 +68,14 @@ used for advanced t/s and used for startup issues (need admin)
 View advanced system setting opens system properties
 it lets you use extra virtual memory when physical RAM becomes full and making computer crash
 You can create a crash dump to prevent Blue Screen of death and helps analysts understand what went wrong during the crash
+
+msinfo32 lets you see the internals of your system
+
+psshutdown lists system internals as the manufacturer
+C:\Windows\System32\control.exe /name Microsoft.Troubleshooting is for t/s
+control.exe opens control panel
+
+
+
+
+
