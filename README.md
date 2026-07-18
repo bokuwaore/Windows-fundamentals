@@ -75,6 +75,16 @@ psshutdown lists system internals as the manufacturer
 C:\Windows\System32\control.exe /name Microsoft.Troubleshooting is for t/s
 control.exe opens control panel
 
+**Computer Management**
+- Task scheduler lets the omputer run tasks automatically like apps, scripts at any time
+- Event viewer shows what events happened on the computer
+  <img width="863" height="418" alt="image" src="https://github.com/user-attachments/assets/c1235041-e01f-4e6a-8387-fd1eed5eaf4e" />
+  <img width="859" height="292" alt="image" src="https://github.com/user-attachments/assets/db90e3f0-f126-4b09-a118-21cd7b5b29a6" />
+
+**System Information**
+
+msinfo32 gathers info about your computer and displays a view of hardware, sys components, and software enviroments
+Enviroment variables store data used by the OS and other programs
 
 
 
