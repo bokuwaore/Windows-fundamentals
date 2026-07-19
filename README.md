@@ -86,6 +86,27 @@ control.exe opens control panel
 msinfo32 gathers info about your computer and displays a view of hardware, sys components, and software enviroments
 Enviroment variables store data used by the OS and other programs
 
+**Resource Monitor**
+
+resmon desplayes CPU, memory, disk, and network usage info
+
+**Command Prompt**
+- hostname shows output of computer name
+- whoami shows name of logged in user
+- ipconfig shows net address setting for computer
+- /? is like man for windows (ipconfig /?)
+- cls clears command prompt screen
+- netstat display protocal of stats and ucrrenct TCP/IP net connections
+- to see man for net, you have to input net help
+- ipconfig/all shows detailed information
+
+ **Registery Editor**
+  central hierarchal database used to store necessary info for one or more user, apps, and hardware on the system (regedt32.exe)
+![Uploading image.png…]()
+
+
+
+
 
 
 
